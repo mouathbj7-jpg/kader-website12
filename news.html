@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="آخر أخبار KADER ضمن أقسام أخبار التيم، الألعاب، السينما، والتقنية." />
+    <title>KADER | الأخبار</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="news" data-lang="ar">
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="index.html" aria-label="العودة إلى الصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-copy">
+            <strong>KADER</strong>
+            <small>منصة إعلامية عربية</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" data-nav>
+          <a href="index.html" data-page-link="home">الرئيسية</a>
+          <a href="about.html" data-page-link="about">من نحن</a>
+          <a href="team.html" data-page-link="team">الأعضاء</a>
+          <a href="news.html" data-page-link="news">الأخبار</a>
+          <a href="projects.html" data-page-link="projects">مشاريع كادر</a>
+          <a href="courses.html" data-page-link="courses">دوراتنا</a>
+          <a href="partnership.html" data-page-link="partnership">التعاون</a>
+          <a class="nav-cta" href="contact.html" data-page-link="contact">تواصل معنا</a>
+          <a class="nav-lang" href="en/news.html" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero__grid">
+          <div class="page-copy reveal">
+            <span class="eyebrow">غرفة الأخبار</span>
+            <h1 class="page-title">تحديثات KADER ضمن تبويبات واضحة وسريعة.</h1>
+            <p class="lead">
+              تم تصميم صفحة الأخبار لتسهّل التصفّح بين المسارات التحريرية المختلفة: أخبار التيم، الألعاب، السينما،
+              والتقنية، مع تجربة تفاعلية مريحة.
+            </p>
+            <div class="tag-row">
+              <span class="tag">أخبار التيم</span>
+              <span class="tag">أخبار الألعاب</span>
+              <span class="tag">أخبار السينما</span>
+              <span class="tag">أخبار التقنية</span>
+            </div>
+          </div>
+          <div class="page-hero__visual reveal" style="--hero-image: url('images/news-cover.jpg');">
+            <div class="page-hero__card">
+              <span class="card-kicker">تغطية فورية</span>
+              <strong>التصنيف أولًا، ثم القراءة السريعة.</strong>
+              <p>التبويبات هنا تمنح المستخدم قدرة مباشرة على الوصول إلى الفئة التي تهمه دون تشتيت.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="news-board">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">آخر التحديثات</span>
+            <h2>انتقل بين الأقسام بنقرة واحدة.</h2>
+            <p>كل تبويب يعرض مجموعة أخبار مصاغة ببطاقات مرئية حديثة وسهلة القراءة.</p>
+          </div>
+
+          <div class="news-tabs reveal" role="tablist" aria-label="تصنيفات الأخبار">
+            <button class="news-tab is-active" type="button" aria-selected="true" data-news-target="team">أخبار التيم</button>
+            <button class="news-tab" type="button" aria-selected="false" data-news-target="gaming">أخبار الألعاب</button>
+            <button class="news-tab" type="button" aria-selected="false" data-news-target="cinema">أخبار السينما</button>
+            <button class="news-tab" type="button" aria-selected="false" data-news-target="tech">أخبار التقنية</button>
+          </div>
+
+          <div class="news-panel is-active" data-news-panel="team" id="team-news" role="tabpanel">
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار التيم</span>
+                <span class="member-index">01</span>
+              </div>
+              <h3>إطلاق سلسلة جديدة من خلف الكواليس</h3>
+              <p>بدأ فريق KADER إعداد محتوى يوثّق مراحل إنتاج المواد المرئية من التخطيط وحتى النشر النهائي.</p>
+              <div class="card-meta">
+                <span>24 أبريل 2026</span>
+                <span>3 دقائق</span>
+              </div>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار التيم</span>
+                <span class="member-index">02</span>
+              </div>
+              <h3>توسيع خطة النشر الأسبوعية</h3>
+              <p>تم اعتماد توزيع أكثر توازنًا بين المواد السريعة والملفات الأعمق لضمان تنوع الإيقاع التحريري.</p>
+              <div class="card-meta">
+                <span>21 أبريل 2026</span>
+                <span>2 دقائق</span>
+              </div>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار التيم</span>
+                <span class="member-index">03</span>
+              </div>
+              <h3>جلسات داخلية لتطوير أسلوب العرض</h3>
+              <p>الفريق يراجع نماذج النشر البصري بهدف تثبيت هوية KADER على الويب والامتدادات المستقبلية.</p>
+              <div class="card-meta">
+                <span>18 أبريل 2026</span>
+                <span>4 دقائق</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="news-panel" data-news-panel="gaming" id="gaming-news" role="tabpanel">
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار الألعاب</span>
+                <span class="member-index">01</span>
+              </div>
+              <h3>ملف خاص حول اتجاهات المحتوى في ألعاب السرد</h3>
+              <p>يعمل القسم على تغطية العناوين التي تجمع بين اللعب والتجربة السينمائية في العرض القصصي.</p>
+              <div class="card-meta">
+                <span>24 أبريل 2026</span>
+                <span>5 دقائق</span>
+              </div>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار الألعاب</span>
+                <span class="member-index">02</span>
+              </div>
+              <h3>تجهيز تغطية مرئية لإصدارات الموسم</h3>
+              <p>خطة تحريرية جديدة تركز على الانطباعات السريعة والمحتوى القابل للمشاركة على المنصات الاجتماعية.</p>
+              <div class="card-meta">
+                <span>20 أبريل 2026</span>
+                <span>3 دقائق</span>
+              </div>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار الألعاب</span>
+                <span class="member-index">03</span>
+              </div>
+              <h3>قراءة في سلوك جمهور الألعاب العربي</h3>
+              <p>تقرير داخلي يرصد أنواع المحتوى الأسرع جذبًا والأكثر قدرة على خلق متابعة طويلة المدى.</p>
+              <div class="card-meta">
+                <span>17 أبريل 2026</span>
+                <span>6 دقائق</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="news-panel" data-news-panel="cinema" id="cinema-news" role="tabpanel">
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار السينما</span>
+                <span class="member-index">01</span>
+              </div>
+              <h3>ملفات قصيرة عن لغة الصورة في الأفلام الحديثة</h3>
+              <p>توسيع التغطية السينمائية داخل KADER لتشمل التحليل البصري والنقاش حول الإخراج والأسلوب.</p>
+              <div class="card-meta">
+                <span>23 أبريل 2026</span>
+                <span>4 دقائق</span>
+              </div>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار السينما</span>
+                <span class="member-index">02</span>
+              </div>
+              <h3>سلسلة ترشيحات لأعمال تستحق المشاهدة</h3>
+              <p>القسم السينمائي يعمل على تقديم اقتراحات مدروسة بصياغة عربية خفيفة وذائقة بصرية عالية.</p>
+              <div class="card-meta">
+                <span>19 أبريل 2026</span>
+                <span>3 دقائق</span>
+              </div>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار السينما</span>
+                <span class="member-index">03</span>
+              </div>
+              <h3>خطة محتوى تواكب المهرجانات والإصدارات الكبرى</h3>
+              <p>يجري تطوير قوالب تغطية تسهّل نقل الأخبار السينمائية بسرعة دون فقدان الطابع التحريري الخاص بالمنصة.</p>
+              <div class="card-meta">
+                <span>15 أبريل 2026</span>
+                <span>5 دقائق</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="news-panel" data-news-panel="tech" id="tech-news" role="tabpanel">
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار التقنية</span>
+                <span class="member-index">01</span>
+              </div>
+              <h3>متابعة أدوات صناع المحتوى في 2026</h3>
+              <p>يستكشف القسم آخر المنصات والأدوات التي تؤثر على صناعة الفيديو والتحرير والنشر الرقمي.</p>
+              <div class="card-meta">
+                <span>24 أبريل 2026</span>
+                <span>4 دقائق</span>
+              </div>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار التقنية</span>
+                <span class="member-index">02</span>
+              </div>
+              <h3>واجهة جديدة تسهّل الوصول إلى ملفات التقنية</h3>
+              <p>تجارب تنظيمية مستمرة تهدف لعرض الأخبار التقنية بطريقة أوضح وأكثر قربًا من اهتمامات الجمهور العربي.</p>
+              <div class="card-meta">
+                <span>22 أبريل 2026</span>
+                <span>2 دقائق</span>
+              </div>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <div class="news-head">
+                <span class="status-badge">أخبار التقنية</span>
+                <span class="member-index">03</span>
+              </div>
+              <h3>ملف قادم عن أدوات الذكاء الاصطناعي للمبدعين</h3>
+              <p>القسم يجهّز سلسلة تغطيات تجمع بين الاستخدام العملي والنظرة التحريرية للأدوات الحديثة.</p>
+              <div class="card-meta">
+                <span>16 أبريل 2026</span>
+                <span>6 دقائق</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">إضاءات تحريرية</span>
+            <h2>كيف يبدو أسلوب الأخبار داخل KADER؟</h2>
+          </div>
+          <div class="card-grid card-grid--3">
+            <article class="surface-card card-stack reveal">
+              <span class="card-kicker">سرعة محسوبة</span>
+              <h3>مختصرات ذكية</h3>
+              <p>بطاقات إخبارية تلتقط جوهر الخبر بسرعة دون التضحية بالوضوح أو الذائقة.</p>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <span class="card-kicker">تنظيم دقيق</span>
+              <h3>تصنيف يسهل العودة</h3>
+              <p>كل مسار إخباري قابل للتوسع ضمن بنية واضحة تساعد على بناء أرشيف مستقبلي منظم.</p>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <span class="card-kicker">قيمة إضافية</span>
+              <h3>أخبار بنبرة KADER</h3>
+              <p>لا نعيد عرض الخبر فقط، بل نقدمه بصياغة تليق بهوية المنصة واهتمامات جمهورها.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="coming-soon reveal">
+            <span class="eyebrow">Coming Soon</span>
+            <h2>ما القادم في صفحة الأخبار؟</h2>
+            <div class="coming-grid">
+              <div class="coming-item">
+                <strong>بحث داخلي</strong>
+                <p>إمكانية فلترة الأخبار بالكلمات المفتاحية والعودة السريعة للملفات السابقة.</p>
+              </div>
+              <div class="coming-item">
+                <strong>مقالات موسعة</strong>
+                <p>ربط التحديثات السريعة بملفات قراءة أعمق للمستخدمين الباحثين عن التحليل.</p>
+              </div>
+              <div class="coming-item">
+                <strong>نشرة أسبوعية</strong>
+                <p>ملخّص منظم يضم أفضل ما نُشر في كل قسم خلال الأسبوع.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-copy">
+              <strong>KADER</strong>
+              <small>منصة إعلامية عربية</small>
+            </span>
+          </a>
+          <p>منصة عربية بهوية داكنة معاصرة، تصنع محتوى بصريًا وثقافيًا وتقنيًا يستحق المتابعة.</p>
+        </div>
+        <div class="footer-links">
+          <h3>التصفح</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="team.html">الأعضاء</a>
+          <a href="contact.html">تواصل معنا</a>
+        </div>
+        <div class="footer-links">
+          <h3>المسارات</h3>
+          <a href="projects.html">مشاريع كادر</a>
+          <a href="courses.html">دوراتنا</a>
+          <a href="partnership.html">التعاون مع كادر</a>
+          <a href="#news-board">التصنيفات الإخبارية</a>
+        </div>
+        <div class="footer-social">
+          <h3>تابعنا</h3>
+          <div class="social-row">
+            <a class="social-link" href="https://www.instagram.com/kader_media1?igsh=MTF1MmRoNTR2ZzQ3NQ==" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2A3 3 0 0 0 4 7v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5Zm4.9-3.35a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1Z"></path></svg>
+            </a>
+            <a class="social-link" href="https://youtube.com/@kadermedia-n1o?si=J7dmYCbrLS9FeEPx" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-2.52-.78-4.2a2.72 2.72 0 0 0-1.92-1.92C18.6 5.1 12 5.1 12 5.1s-6.6 0-8.3.78A2.72 2.72 0 0 0 1.78 7.8C1 9.48 1 12 1 12s0 2.52.78 4.2a2.72 2.72 0 0 0 1.92 1.92C5.4 18.9 12 18.9 12 18.9s6.6 0 8.3-.78a2.72 2.72 0 0 0 1.92-1.92C23 14.52 23 12 23 12ZM10 15.5v-7l6 3.5Z"></path></svg>
+            </a>
+            <a class="social-link" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 2h2.6c.3 1.7 1.3 3.2 2.9 4.1.8.5 1.7.8 2.6.9v2.7c-1.6-.1-3.1-.6-4.5-1.4v7.1c0 3.6-2.9 6.6-6.6 6.6S5 19 5 15.4s2.9-6.6 6.6-6.6c.3 0 .6 0 .9.1v2.8a3.5 3.5 0 0 0-.9-.1 3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 3.8-3.8V2Z"></path></svg>
+            </a>
+          </div>
+          <p class="footer-note">واجهة عربية أنيقة مصممة لتمنح KADER حضورًا بصريًا حديثًا من أول زيارة.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom__inner">
+          <span>© <span data-current-year></span> KADER. جميع الحقوق محفوظة.</span>
+          <span>صُمّم بهوية سينمائية داكنة تناسب الإعلام الرقمي الحديث.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="تواصل مع KADER بخصوص المشاريع أو الشراكات أو الاستفسارات العامة." />
+    <title>KADER | تواصل معنا</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="contact" data-lang="ar">
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="index.html" aria-label="العودة إلى الصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-copy">
+            <strong>KADER</strong>
+            <small>منصة إعلامية عربية</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-nav-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" data-nav>
+          <a href="index.html" data-page-link="home">الرئيسية</a>
+          <a href="about.html" data-page-link="about">من نحن</a>
+          <a href="team.html" data-page-link="team">الأعضاء</a>
+          <a href="news.html" data-page-link="news">الأخبار</a>
+          <a href="projects.html" data-page-link="projects">مشاريع كادر</a>
+          <a href="courses.html" data-page-link="courses">دوراتنا</a>
+          <a href="partnership.html" data-page-link="partnership">التعاون</a>
+          <a class="nav-cta" href="contact.html" data-page-link="contact">تواصل معنا</a>
+          <a class="nav-lang" href="en/contact.html" data-lang-switch="en">EN</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero__grid">
+          <div class="page-copy reveal">
+            <span class="eyebrow">تواصل معنا</span>
+            <h1 class="page-title">ابدأ حديثك مع KADER من أي مسار يناسبك.</h1>
+            <p class="lead">
+              سواء كنت جهة ترغب في التعاون، صانع محتوى، أو متابعًا لديه استفسار، فهذه الصفحة صُممت لتجعل التواصل
+              مباشرًا وواضحًا ضمن تجربة عربية مريحة.
+            </p>
+            <div class="tag-row">
+              <span class="tag">استفسارات</span>
+              <span class="tag">شراكات</span>
+              <span class="tag">مشاريع</span>
+              <span class="tag">دورات</span>
+            </div>
+          </div>
+          <div class="page-hero__visual reveal" style="--hero-image: url('images/contact-cover.jpg');">
+            <div class="page-hero__card">
+              <span class="card-kicker">مباشرة وواضحة</span>
+              <strong>كل رسالة تبدأ من هنا.</strong>
+              <p>نرتب قنوات التواصل بحيث تصل رسالتك إلى الفريق المناسب بأسرع شكل ممكن.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container contact-grid">
+          <div class="card-grid card-grid--2">
+            <article class="surface-card card-stack reveal">
+              <span class="card-kicker">البريد</span>
+              <h3><a href="mailto:kadermedia1@gmail.com">kadermedia1@gmail.com</a></h3>
+              <p>للاستفسارات العامة، التعاونات، وترتيب المراسلات الرسمية الخاصة بالمنصة.</p>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <span class="card-kicker">الهاتف / واتساب</span>
+              <h3><a href="tel:+218946124804">+218946124804</a></h3>
+              <p>للتواصل السريع بخصوص الشراكات والمواعيد والاجتماعات التنسيقية.</p>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <span class="card-kicker">الموقع</span>
+              <h3>ليبيا / عن بُعد</h3>
+              <p>نعمل بمرونة رقمية تتيح إدارة المشاريع والتغطيات والتعاونات من أي مكان.</p>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <span class="card-kicker">أوقات الرد</span>
+              <h3>الأحد - الخميس</h3>
+              <p>من 10:00 صباحًا حتى 6:00 مساءً مع متابعة إضافية للطلبات العاجلة.</p>
+            </article>
+          </div>
+
+          <form class="contact-form reveal" data-contact-form>
+            <div class="field">
+              <label for="name">الاسم الكامل</label>
+              <input id="name" name="name" type="text" placeholder="اكتب اسمك" required />
+            </div>
+            <div class="field">
+              <label for="email">البريد الإلكتروني</label>
+              <input id="email" name="email" type="email" placeholder="name@example.com" required />
+            </div>
+            <div class="field">
+              <label for="subject">نوع الطلب</label>
+              <select id="subject" name="subject" required>
+                <option value="">اختر نوع الطلب</option>
+                <option value="partnership">شراكة أو تعاون</option>
+                <option value="project">مشروع أو إنتاج</option>
+                <option value="course">استفسار عن الدورات</option>
+                <option value="general">استفسار عام</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message" placeholder="اكتب تفاصيل طلبك هنا..." required></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">إرسال الرسالة</button>
+            <div class="form-feedback" data-form-feedback></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">أسئلة سريعة</span>
+            <h2>إجابات مختصرة قبل أن تراسلنا.</h2>
+          </div>
+          <div class="faq-grid">
+            <article class="surface-card card-stack reveal">
+              <h3>هل يمكن طلب مشروع خاص؟</h3>
+              <p>نعم، يمكن مناقشة مشاريع إنتاج أو حملات أو تطوير واجهات مرتبطة بهوية KADER أو بالشريك.</p>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <h3>هل باب الشراكات مفتوح؟</h3>
+              <p>بالتأكيد، خاصة للتعاونات التي تتقاطع مع الثقافة، التقنية، التعليم، أو المحتوى البصري.</p>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <h3>متى تبدأ الدورات؟</h3>
+              <p>البرامج التعليمية قيد التنظيم، ويمكن ترك بياناتك وسنبلغك فور فتح التسجيل.</p>
+            </article>
+            <article class="surface-card card-stack reveal">
+              <h3>هل يمكن الانضمام للفريق؟</h3>
+              <p>سيتم تخصيص مساحة مستقبلية لذلك، ويمكنك حاليًا إرسال نبذة مختصرة عن خبرتك عبر النموذج.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="coming-soon reveal">
+            <span class="eyebrow">Coming Soon</span>
+            <h2>تحديثات مقبلة لصفحة التواصل.</h2>
+            <div class="coming-grid">
+              <div class="coming-item">
+                <strong>نموذج شراكة مخصص</strong>
+                <p>تفاصيل أوسع للشراكات والفعاليات مع حقول مهيأة لكل نوع تعاون.</p>
+              </div>
+              <div class="coming-item">
+                <strong>تكامل خرائط</strong>
+                <p>عرض مرئي أوضح للموقع الجغرافي ومناطق العمل عند اعتماد العنوان النهائي.</p>
+              </div>
+              <div class="coming-item">
+                <strong>مركز اجتماعي</strong>
+                <p>روابط مباشرة لكل منصات KADER مع بطاقات تعريف مختصرة لكل قناة.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-copy">
+              <strong>KADER</strong>
+              <small>منصة إعلامية عربية</small>
+            </span>
+          </a>
+          <p>منصة عربية بهوية داكنة معاصرة، تصنع محتوى بصريًا وثقافيًا وتقنيًا يستحق المتابعة.</p>
+        </div>
+        <div class="footer-links">
+          <h3>التصفح</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">من نحن</a>
+          <a href="team.html">الأعضاء</a>
+          <a href="contact.html">تواصل معنا</a>
+        </div>
+        <div class="footer-links">
+          <h3>المسارات</h3>
+          <a href="news.html">الأخبار</a>
+          <a href="projects.html">مشاريع كادر</a>
+          <a href="courses.html">دوراتنا</a>
+          <a href="partnership.html">التعاون مع كادر</a>
+        </div>
+        <div class="footer-social">
+          <h3>تابعنا</h3>
+          <div class="social-row">
+            <a class="social-link" href="https://www.instagram.com/kader_media1?igsh=MTF1MmRoNTR2ZzQ3NQ==" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2A3 3 0 0 0 4 7v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5Zm4.9-3.35a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1Z"></path></svg>
+            </a>
+            <a class="social-link" href="https://youtube.com/@kadermedia-n1o?si=J7dmYCbrLS9FeEPx" target="_blank" rel="noopener" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-2.52-.78-4.2a2.72 2.72 0 0 0-1.92-1.92C18.6 5.1 12 5.1 12 5.1s-6.6 0-8.3.78A2.72 2.72 0 0 0 1.78 7.8C1 9.48 1 12 1 12s0 2.52.78 4.2a2.72 2.72 0 0 0 1.92 1.92C5.4 18.9 12 18.9 12 18.9s6.6 0 8.3-.78a2.72 2.72 0 0 0 1.92-1.92C23 14.52 23 12 23 12ZM10 15.5v-7l6 3.5Z"></path></svg>
+            </a>
+            <a class="social-link" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 2h2.6c.3 1.7 1.3 3.2 2.9 4.1.8.5 1.7.8 2.6.9v2.7c-1.6-.1-3.1-.6-4.5-1.4v7.1c0 3.6-2.9 6.6-6.6 6.6S5 19 5 15.4s2.9-6.6 6.6-6.6c.3 0 .6 0 .9.1v2.8a3.5 3.5 0 0 0-.9-.1 3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 3.8-3.8V2Z"></path></svg>
+            </a>
+          </div>
+          <p class="footer-note">واجهة عربية أنيقة مصممة لتمنح KADER حضورًا بصريًا حديثًا من أول زيارة.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom__inner">
+          <span>© <span data-current-year></span> KADER. جميع الحقوق محفوظة.</span>
+          <span>صُمّم بهوية سينمائية داكنة تناسب الإعلام الرقمي الحديث.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
